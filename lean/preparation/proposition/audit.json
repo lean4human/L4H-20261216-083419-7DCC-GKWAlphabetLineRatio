@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Small dimensions do not affect a limit along the filter.",
+      "clause": "subcube-22",
+      "conclusion": "The conclusion is the printed equality or convergence.",
+      "definitions": "The counting function is the one defined above the target in the same file.",
+      "dependencies": "Uses the real logarithm and convergence of the pinned Mathlib.",
+      "hypotheses": "The fixed parameters are fixed before the dimension grows.",
+      "nonvacuity": "The objects of the statement exist, so the claim is not empty.",
+      "quantifiers": "The quantifiers of the row are those of the printed sentence.",
+      "scope_and_credit": "The question is the second half of the sentence of the source, answered in the cited note.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6d759741f4b5819bba39c85204087ce2a51d370d74cac3532122e62a77a37cb1",
+  "repository": "lean4human/L4H-20261216-083419-7DCC-GKWAlphabetLineRatio",
+  "reviewer_operation": "site-review-BFAVj-H-fSOhN2AvrVLjkd8kLHr5sLrtxR4zPldBU0M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The row states the printed question of this passage with the same quantifiers, the same normalization by the size of the parity class or the number of words, and the same constant, and the Lean target expresses it with the definitions given above it. Nothing of the passage is left out, and the later answer is recorded in the references only.",
+  "source_digest": "2ad81c9b2c2d78c6e1001f8a9fb25bde18b31530c145d7b2e0c73e15a6779349",
+  "target_id": "proposition"
+}
