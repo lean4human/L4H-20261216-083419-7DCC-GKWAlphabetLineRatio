@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DCC-GKWAlphabetLineRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e039e1211ed8c3251017054a25062fb756c2ab122b0714a6d49dd058ba45de28",
+      "source": {
+        "revision": "90eceb95f98da9fe85167f8200d33d1d74b748df",
+        "path": "README.md",
+        "sha256": "2ad81c9b2c2d78c6e1001f8a9fb25bde18b31530c145d7b2e0c73e15a6779349",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 18, S8 after Problem 8.2",
+        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $q\\ge3$, does $q^{-d}\\log(f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d))\\to0$?",
+          "title": "Comparing unrestricted partitions with line partitions over larger alphabets",
+          "value": "This measures the logarithmic cost per vertex of allowing parts of every dimension."
+        },
+        "zh": {
+          "statement": "对每个固定整数 $q\\ge3$，是否有 $q^{-d}\\log(f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d))\\to0$？",
+          "title": "较大字母表上任意划分与直线划分的比较",
+          "value": "该结论确定了允许所有维数后，每个顶点对应的对数增量。"
+        }
+      }
+    }
+  }
 }
