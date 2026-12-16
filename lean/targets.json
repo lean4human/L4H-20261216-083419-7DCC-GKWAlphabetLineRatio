@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e039e1211ed8c3251017054a25062fb756c2ab122b0714a6d49dd058ba45de28",
-      "source": {
-        "revision": "90eceb95f98da9fe85167f8200d33d1d74b748df",
-        "path": "README.md",
-        "sha256": "2ad81c9b2c2d78c6e1001f8a9fb25bde18b31530c145d7b2e0c73e15a6779349",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 18, S8 after Problem 8.2",
-        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count."
-      },
       "reading": {
         "en": {
           "statement": "For each fixed integer $q\\ge3$, does $q^{-d}\\log(f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d))\\to0$?",
@@ -37,7 +23,45 @@
           "title": "较大字母表上任意划分与直线划分的比较",
           "value": "该结论确定了允许所有维数后，每个顶点对应的对数增量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The alphabet is fixed and has at least three symbols.",
+        "correspondence": {
+          "conclusion": "For each fixed integer $q\\ge3$, does $q^{-d}\\log(f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d))\\to0$?",
+          "correspondence": "The log ratio divided by the number of words tends to zero. This isolates the explicit ratio question.",
+          "definitions": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "hypotheses": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "reviewer": "site-review-BFAVj-H-fSOhN2AvrVLjkd8kLHr5sLrtxR4zPldBU0M",
+          "scope": "p. 18, S8 after Problem 8.2",
+          "source_statement": "Finally, Corollary 1.6 gives the leading asymptotics for partitions of [q]^{d} under fixed dimension restrictions. For every q\\geq 3 , the function r/q^{r} attains its maximum uniquely at r=1 . It remains open to determine the second-order asymptotics and to decide whether f^{(q)}(d)/f^{(q)}_{\\{1\\}}(d)=\\exp(o(q^{d})) , where f^{(q)}(d) counts unrestricted partitions of [q]^{d} ."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+        "evidence": {
+          "audit_sha256": "690ff17be1a13d72dcbf7fc3da4456ad4de0e577e0192bb04bcfbb2a1a3bec81",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6d759741f4b5819bba39c85204087ce2a51d370d74cac3532122e62a77a37cb1"
+        },
+        "nonvacuity": "Parallel coordinate lines tile every positive dimension.",
+        "preparer": "site-publication-90eceb95f98da9fe85167f8200d33d1d74b748df",
+        "reviewer": "site-review-BFAVj-H-fSOhN2AvrVLjkd8kLHr5sLrtxR4zPldBU0M",
+        "source_sha256": "2ad81c9b2c2d78c6e1001f8a9fb25bde18b31530c145d7b2e0c73e15a6779349",
+        "target_digest": "e039e1211ed8c3251017054a25062fb756c2ab122b0714a6d49dd058ba45de28"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 18, S8 after Problem 8.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang ask this in Section 8. Zixuan He answers it in Theorem 1 by proving a common expansion for the unrestricted count and the line count.",
+        "revision": "90eceb95f98da9fe85167f8200d33d1d74b748df",
+        "sha256": "2ad81c9b2c2d78c6e1001f8a9fb25bde18b31530c145d7b2e0c73e15a6779349"
+      },
+      "state": "ready",
+      "target_digest": "e039e1211ed8c3251017054a25062fb756c2ab122b0714a6d49dd058ba45de28"
     }
   }
 }
